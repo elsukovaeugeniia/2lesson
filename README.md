@@ -1,5 +1,5 @@
-#Продакшн https://elsukovaeugeniia.github.io/1lesson/ 
+#Продакшн https://elsukovaeugeniia.github.io/2lesson/ 
 
 
-![CI](https://github.com/elsukovaeugeniia/1lesson/actions/workflows/web.yml/badge.svg)
+![CI](https://github.com/elsukovaeugeniia/2lesson/actions/workflows/web.yml/badge.svg)
 
